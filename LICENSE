@@ -1,0 +1,52 @@
+PROPRIETARY SOFTWARE LICENSE
+
+Copyright (c) 2024–2026 ITSharpPRO (IT Pro Software Development) and Andrii Voznesenskyi.
+All rights reserved.
+
+Project: IT Solutions (itsharppro/it_solutions_laravel)
+Owner:   ITSharpPRO – IT Pro Software Development, https://itsharppro.com
+Author:  Andrii Voznesenskyi (GitHub: @SaintAngeLs)
+Contact: info@itsharppro.com · voznesenskijandrej5@gmail.com
+
+1. OWNERSHIP
+   This software, including its source code, object code, database schemas, configuration,
+   documentation, designs, texts and all modifications made by or for ITSharpPRO (together,
+   the "Software"), is the exclusive property of ITSharpPRO and its author, and is protected by
+   copyright law and international treaties. Nothing in this repository transfers ownership.
+
+2. NO LICENCE WITHOUT WRITTEN PERMISSION
+   No right to use, copy, modify, merge, publish, distribute, sublicense, sell, rent, lease,
+   host as a service, reverse engineer, decompile or create derivative works of the Software is
+   granted, except under a separate written agreement signed by ITSharpPRO. Access to this
+   repository (including read access on GitHub) does not grant any licence.
+
+3. CONFIDENTIALITY
+   The Software and any information obtained from it are confidential. You may not disclose
+   them to any third party without prior written consent of ITSharpPRO.
+
+4. CONTRIBUTIONS
+   Any contribution (code, documentation, designs, ideas) submitted to this repository is
+   assigned to ITSharpPRO and becomes part of the Software under this licence, unless agreed
+   otherwise in writing.
+
+5. THIRD-PARTY COMPONENTS
+   The Software includes third-party components that remain under their own licences, listed
+   in THIRD_PARTY_NOTICES.md (for example the Laravel framework – MIT, Bootstrap – MIT, and the
+   "HighTech" HTML template by HTML Codex – Creative Commons Attribution 4.0, see
+   licenses/HTML-CODEX-TEMPLATE-LICENSE.txt). This licence does not restrict your rights under
+   those licences for those components, and their required attributions must be kept.
+
+6. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. IN NO EVENT
+   SHALL ITSHARPPRO OR THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM
+   OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+7. TERMINATION AND ENFORCEMENT
+   Any use outside a written agreement is unauthorised and may result in civil and criminal
+   liability. ITSharpPRO reserves the right to enforce its rights to the fullest extent of the law.
+
+8. GOVERNING LAW
+   This licence is governed by the laws of the Republic of Poland. Disputes are resolved by the
+   court competent for the registered office of the copyright holder.
+
+For licensing, partnership or permission requests: info@itsharppro.com

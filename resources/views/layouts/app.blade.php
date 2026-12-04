@@ -1,11 +1,14 @@
 <!DOCTYPE html>
+{{-- IT Solutions – © ITSharpPRO (IT Pro Software Development) and Andrii Voznesenskyi. All rights reserved. Proprietary – see LICENSE. --}}
 <html lang="en">
 
 <head>
     <meta charset="utf-8">
     <title>@yield('title', 'HighTech - IT Solutions Website Template')</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta content="" name="keywords">
+    <meta content="IT solutions, software development, ITSharpPRO" name="keywords">
+    <meta name="author" content="ITSharpPRO – IT Pro Software Development, Andrii Voznesenskyi">
+    <meta name="copyright" content="© ITSharpPRO – IT Pro Software Development. All rights reserved.">
     <meta content="" name="description">
 
     <!-- Google Web Fonts -->

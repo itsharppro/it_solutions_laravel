@@ -1,9 +1,34 @@
 {
-    "name": "laravel/laravel",
+    "name": "itsharppro/it-solutions",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
-    "keywords": ["laravel", "framework"],
-    "license": "MIT",
+    "description": "IT Solutions – company website for IT service providers. Proprietary software by ITSharpPRO (IT Pro Software Development).",
+    "keywords": [
+        "itsharppro",
+        "it-solutions",
+        "laravel",
+        "website"
+    ],
+    "license": "proprietary",
+    "homepage": "https://itsharppro.com",
+    "authors": [
+        {
+            "name": "Andrii Voznesenskyi",
+            "email": "voznesenskijandrej5@gmail.com",
+            "homepage": "https://github.com/SaintAngeLs",
+            "role": "Author, lead developer"
+        },
+        {
+            "name": "ITSharpPRO – IT Pro Software Development",
+            "email": "info@itsharppro.com",
+            "homepage": "https://itsharppro.com",
+            "role": "Owner"
+        }
+    ],
+    "support": {
+        "email": "info@itsharppro.com",
+        "issues": "https://github.com/itsharppro/it_solutions_laravel/issues",
+        "source": "https://github.com/itsharppro/it_solutions_laravel"
+    },
     "require": {
         "php": "^8.2",
         "laravel/framework": "^11.9",
