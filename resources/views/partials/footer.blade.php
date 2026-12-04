@@ -28,7 +28,7 @@
         <hr class="text-light mt-5 mb-4">
         <div class="row">
             <div class="col-md-6 text-center text-md-start">
-                <span class="text-light"><a href="#" class="text-secondary">© Your Site Name</a>, All rights reserved.</span>
+                <span class="text-light">© {{ date('Y') }} <a href="https://itsharppro.com" class="text-secondary">ITSharpPRO – IT Pro Software Development</a>. All rights reserved.</span>
             </div>
             <div class="col-md-6 text-center text-md-end">
                 <span class="text-light">Designed By <a href="https://htmlcodex.com" class="text-secondary">HTML Codex</a></span>
